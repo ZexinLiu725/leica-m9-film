@@ -1,6 +1,6 @@
 # Leica M9 Film Firmware
 
-给徕卡 M9 加上胶片滤镜：GR 正片 50% / 100%、负片。滤镜文件放在 SD 卡的 FILM 文件夹里，开机自动扫描，菜单里选。
+给徕卡 M9 加上胶片滤镜：GR 正片 40% / 50% / 100%、GR 负片、Kodak 5207、Kodak TX400、Kodak UM400。滤镜文件放在 SD 卡的 FILM 文件夹里，开机自动扫描，菜单里选。
 
 ## 致谢
 
@@ -26,8 +26,12 @@
 
 ## 滤镜
 
-- GR2P_50.M9F 正片 50%
-- GR2P_FUL.M9F 正片 100%
-- NEGATIVE.M9F 负片
+- 01GRP040.M9F GR2 Pos 40
+- 02GRP050.M9F GR2 Pos 50
+- 03GRP100.M9F GR2 Pos 100
+- 04GR3NEG.M9F GR3 Neg
+- 05K5207.M9F Kodak 5207
+- 06KTX400.M9F Kodak TX400
+- 07KUM400.M9F Kodak UM400
 
 刷机有风险，后果自负。
