@@ -2,6 +2,15 @@
 
 给徕卡 M9 加上胶片滤镜：GR 正片 40% / 50% / 100%、GR 负片、Kodak 5207、Kodak TX400、Kodak UM400。滤镜文件放在 SD 卡的 FILM 文件夹里，开机自动扫描，菜单里选。
 
+
+![M9 Film](promo/01-hero.jpg)
+
+![色彩对照](promo/02-color.jpg)
+
+![滤镜菜单](promo/03-menu.jpg)
+
+![管线](promo/04-pipeline.jpg)
+
 ## 致谢
 
 本固件站在前人的肩膀上：
