@@ -53,14 +53,14 @@
 
 SD-card film filter support for the Leica M9, built on the Pro Max foundation by LiJianle / ROIKIMI. Filters live in a `FILM/` folder on the SD card; the firmware scans them at boot.
 
-- `src/film-sd/` — SD film implementation and offline tests (RC3 line)
+- `src/film-sd/` — SD film implementation and offline tests (v1.0 line)
 - `tools/` — early colour reference / fitting tools
 - `promo/` — current promo images (7-filter set)
 - `third-party/` — upstream licence and credits
 
 ## Status and risk
 
-RC3 firmware is published in the main repository releases. Real-camera verification of RC3 has not been reported yet; do not treat simulator results as proof. Flashing firmware can brick a camera — full battery, back up photos and the stock firmware first, and proceed at your own risk.
+v1.0 firmware is published in the main repository releases. Real-camera verification of v1.0 has not been reported yet; do not treat simulator results as proof. Flashing firmware can brick a camera — full battery, back up photos and the stock firmware first, and proceed at your own risk.
 
 ## Credits
 
