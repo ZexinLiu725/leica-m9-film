@@ -35,3 +35,32 @@
 - 07KUM400.M9F Kodak UM400
 
 刷机有风险，后果自负。
+
+## 源码
+
+源码已整理开源（MIT）：`src/film-sd/` 为 SD 滤镜实现与离线测试，`tools/` 为早期色彩工具，`promo/` 为宣发图，构建说明见 `BUILDING.md`，文件清单见 `MANIFEST.md`。上游 Pro Max 许可证保留在 `third-party/LICENSE-upstream-ProMax`。
+
+# Leica M9 Film — source
+
+SD-card film filter support for the Leica M9, built on the Pro Max foundation by LiJianle / ROIKIMI. Filters live in a `FILM/` folder on the SD card; the firmware scans them at boot.
+
+- `src/film-sd/` — SD film implementation and offline tests (RC3 line)
+- `tools/` — early colour reference / fitting tools
+- `promo/` — current promo images (7-filter set)
+- `third-party/` — upstream licence and credits
+
+## Status and risk
+
+RC3 firmware is published in the main repository releases. Real-camera verification of RC3 has not been reported yet; do not treat simulator results as proof. Flashing firmware can brick a camera — full battery, back up photos and the stock firmware first, and proceed at your own risk.
+
+## Credits
+
+- Pro Max foundation: LiJianle (ROIKIMI), MIT — see `third-party/LICENSE-upstream-ProMax`
+- GR positive/negative colour reference: Ricoh GR series (reference only)
+- Lens parameters: Adobe lens profiles (reference only)
+
+Kodak, Ricoh, Leica and GR are trademarks of their owners; filter names do not imply official endorsement.
+
+## Licence
+
+MIT for the code in this directory. Upstream code remains under its own MIT licence.
