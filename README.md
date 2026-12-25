@@ -1,4 +1,6 @@
-# Leica M9 Pro Max v1.3 RC24
+# Leica M9 Pro Max v1.3 RC24 正式版（ZeroBuiltin）
+
+**最新推荐版本，新装/升级请用 RC24。**
 
 给徕卡 M9 的非官方社区固件：在 LiJianle 的 Pro Max v1.3 地基上，加入机内「除碳 5219」电影胶片模拟与自适应红晕、三档 HDF 高光柔焦、SD 卡外置 .M9F 胶片生态，以及六轮无损系统加速。
 
